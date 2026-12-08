@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="Moda feminina com estilo brasileiro. Confira roupas, acessórios, promoções e novidades da Morena Rosa.">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="shortcut icon" href="Imagens/vestir.png" type="image/x-icon">
+    <title>NoCabide</title>
+</head>
+
+<body>
+    <header role="banner">
+        <div class="menu-principal">
+            <div id="logo"><img src="Imagens/vestir.png" alt="Logo do NoCabide"></div>
+            <nav class="nav-links" role="navigation" aria-label="menu-principal">
+                <a href="#" class="nav-item" data-dropdown="dropdown-roupas">
+                    <span>Roupas</span>
+                </a>
+                <a href="#" class="nav-item" data-dropdown="dropdown-acessorios">
+                    <span>Acessórios</span>
+                </a>
+                <a href="#" class="nav-item" data-dropdown="dropdown-promocoes">
+                    <span>Promoções</span>
+                </a>
+                <a href="#" class="nav-item" data-dropdown="dropdown-novidades">
+                    <span>Novidades</span>
+                </a>
+                <div id="dropdown-roupas" class="dropdown">
+                    <div class="dropdown-content">
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Categorias</h3>
+                            </a>
+                            <ul id="Divisória">
+                                <li><a href="#">Vestidos</a></li>
+                                <li><a href="#">Blusas</a></li>
+                                <li><a href="#">Calças</a></li>
+                                <li><a href="#">Casacos e Jaquetas</a></li>
+                                <li><a href="#">Jeans</a></li>
+                                <li><a href="#">Saias</a></li>
+                                <li><a href="#">Camisas</a></li>
+                                <li><a href="#">Macacões</a></li>
+                                <li><a href="#">Shorts e Bermudas</a></li>
+                                <li><a href="#">T-Shirts</a></li>
+                                <li><a href="#">Bodies</a></li>
+                                <li><a href="#">Conjuntos</a></li>
+                                <li class="ver-tudo-item"><a href="#">Ver tudo &gt;</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Coleções Especiais</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">Camisetas</a></li>
+                                <li><a href="#">Shorts</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Tamanhos</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">34</a></li>
+                                <li><a href="#">36 / PP</a></li>
+                                <li><a href="#">38 / P</a></li>
+                                <li><a href="#">40 / M</a></li>
+                                <li><a href="#">42 / G</a></li>
+                                <li><a href="#">44 / GG</a></li>
+                                <li><a href="#">46</a></li>
+                                <li><a href="#">Tamanho único</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div id="dropdown-acessorios" class="dropdown">
+                    <div class="dropdown-content">
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Categorias</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">Relógios</a></li>
+                                <li><a href="#">Bolsas</a></li>
+                                <li><a href="#">Cintos</a></li>
+                                <li><a href="#">Brincos</a></li>
+                                <li><a href="#">Anéis</a></li>
+                                <li class="ver-tudo-item"><a href="#">Ver tudo &gt;</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Óculos de Sol</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">Óculos Polarizados</a></li>
+                                <li><a href="#">Óculos Fashion</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div id="dropdown-promocoes" class="dropdown">
+                    <div class="dropdown-content">
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Descontos da Semana</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">Ofertas Especiais</a></li>
+                                <li><a href="#">Descontos de Outlet</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div id="dropdown-novidades" class="dropdown">
+                    <div class="dropdown-content">
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Lançamentos Recentes</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">Novos Produtos</a></li>
+                                <li><a href="#">Coleções Exclusivas</a></li>
+                            </ul>
+                        </div>
+                        <div class="dropdown-section">
+                            <a href="#">
+                                <h3>Tendências de Moda</h3>
+                            </a>
+                            <ul>
+                                <li><a href="#">Tendências de Primavera</a></li>
+                                <li><a href="#">Tendências de Outono</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <div id="buscar"><a href="#" aria-label="Abrir busca"><img src="Imagens/lupa.png" alt="Icone de Lupa"></a></div>
+            <div id="barra-de-busca">
+                <div id="conteudo-busca">
+                    <img src="Imagens/lupa.png" alt="Icone de Busca" class="icone-busca">
+                    <input type="text" placeholder="O que você procura?" aria-label="Campo de Busca">
+                    <span id="fechar-busca" aria-label="Fechar busca" role="button" tabindex="0">&times;</span>
+                </div>
+            </div>
+            <div id="favoritos" class="tooltip">
+                <a href="#"><img src="Imagens/Coração.png" alt="favoritos"></a>
+                <span class="tooltiptext">Favoritos</span>
+            </div>
+            <div id="login" class="tooltip">
+                <a href="#"><img src="Imagens/mulher.png" alt="Login"></a>
+                <span class="tooltiptext">Login</span>
+            </div>
+            <div id="login-popup" class="popup">
+                <div class="popup-content">
+                    <p><strong>Escolha como entrar</strong></p>
+                    <div class="login-options">
+                        <button class="option">Entrar com E-mail e Senha</button>
+                        <button class="option">Receber código de acesso via E-mail</button>
+                        <button class="option">Esqueceu seu Login</button>
+                        <button class="option">Cadastre-se</button>
+                    </div>
+                </div>
+            </div>
+            <div id="carrinho" class="tooltip">
+                <a href="#"><img src="Imagens/sacolas-de-compras.png" alt="Carrinho"></a>
+                <span class="tooltiptext">Sacola</span>
+            </div>
+            <div id="carrinho-popup" class="popups">
+                <div class="popup-contente">
+                    <span class="close">&times;</span>
+                    <h2>Sacola de Compras</h2>  
+                    <div class="empty-cart">
+                        <img src="Imagens/sacolas-de-compras.png" alt="Sacola vazia">
+                        <p>Sua sacola está vazia!</p>
+                    </div>
+                </div>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+                <span class="hamburger"></span>
+            </button>
+        </div>
+        <nav class="mobile-nav" aria-label="Menu Mobile">
+            <a href="#">Roupas</a>
+            <a href="#">Acessórios</a>
+            <a href="#">Promoções</a>
+            <a href="#">Novidades</a>
+        </nav>
+    </header>
+    <main>
+        <section id="SlideShow">
+            <div class="slideshow-container">
+                <div class="slides">
+                    <img src="Imagens/exemplo-4.webp" alt="Imagem 1">
+                    <img src="Imagens/exemplo-4.webp" alt="Imagem 2">
+                    <img src="Imagens/exemplo-4.webp" alt="Imagem 3">
+                </div>
+                <a class="prev" onclick="moveSlide(-1)"><img src="Imagens/seta-esquerda.png" alt="Previous"></a>
+                <a class="next" onclick="moveSlide(1)"><img src="Imagens/seta-direita.png" alt="Next"></a>
+                <div class="dots">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </section>
+        <section id="Destaque">
+            <a href="#">
+                <img src="Imagens/exemplo.webp" alt="Imagem 1">
+                <div class="text-overlay">
+                    <h2>Título 1</h2>
+                    <p>Texto abaixo</p>
+                </div>
+            </a>
+            <a href="#">
+                <img src="Imagens/exemplo.webp" alt="Imagem 2">
+                <div class="text-overlay">
+                    <h2>Título 2</h2>
+                    <p>Texto abaixo</p>
+                </div>
+            </a>
+            <a href="#">
+                <img src="Imagens/exemplo.webp" alt="Imagem 3">
+                <div class="text-overlay">
+                    <h2>Título 3</h2>
+                    <p>Texto abaixo</p>
+                </div>
+            </a>
+            <div class="slider-navegação">
+                <button class="Esquerda">
+                    <img src="Imagens/seta-esquerda.png" alt="Esquerda">
+                </button>
+                <button class="Direito">
+                    <img src="Imagens/seta-direita.png" alt="Direita">
+                </button>
+            </div>
+        </section>
+        <section id="Informação">
+            <article>
+                <div class="info-container">
+                    <div class="info-titles">
+                        <h2>Pague com Pix</h2>
+                        <h2>Parcelamento</h2>
+                        <h2>Compre & Retire</h2>
+                        <h2>Trocas</h2>
+                    </div>
+                    <div class="info-divider"></div>
+                    <div class="info-slider">
+                        <div class="info-texts">
+                            <p>e ganhe 5% de desconto</p>
+                            <p>Parcele em até 12x sem juros</p>
+                            <p>No mesmo dia</p>
+                            <p>Prazo de 30 dias úteis</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controles">
+                    <button class="antes"><img src="Imagens/seta-esquerda.png" alt="antes"></button>
+                    <button class="depois"><img src="Imagens/seta-direita.png" alt="depois"></button>
+                </div>
+            </article>
+        </section>
+        <section id="Roupas">
+            <div class="image-container">
+                <a href="#">
+                    <img src="Imagens/exemplo-2.webp" alt="Imagem 1">
+                    <div class="texto-overlay">
+                        <h2>Título 1</h2>
+                        <p>Texto referente ao título 1</p>
+                    </div>
+                </a>
+                <a href="#">
+                    <img src="Imagens/exemplo-2.webp" alt="Imagem 2">
+                    <div class="texto-overlay">
+                        <h2>Título 2</h2>
+                        <p>Texto referente ao título 2</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section id="QuemSomos">
+            <article class="Quem-Somos"><img src="Imagens/exemplo-3.webp" alt="Imagem representando a marca">
+                <div class="texto">
+                    <li>
+                        <h1>APAIXONE-SE POR VOCÊ MESMA!</h1>
+                        <p class="paragrafo visivel">A Morena Rosa, uma das principais marcas de roupas femininas do Brasil, é sinônimo de uma moda
+                            que traduz as tendências mais atuais de forma criativa, feminina e com identidade brasileira.
+                        </p>
+                        <p class="paragrafo oculto">Fundada em 1993, a marca aposta em looks e acessórios que representam o estilo de vida de
+                            mulheres modernas e sofisticadas que refletem a essência vibrante da brasileira.</p>
+                            <button id="Botão">Ver mais</button>
+                    </li>
+                </div>
+            </article>
+        </section>
+        <section id="Cadastre-se">
+            <article>
+                <div class="Texto-Inicial">
+                    <h1>No cabide Bazar</h1>
+                    <p>Cadastre-se para receber as novidades e ganhe 15% na primeira compra!</p>
+                </div>
+                <div class="Cadastro">
+                    <div class="input-group">
+                        <input type="text" id="nome" placeholder="Nome">
+                        <span class="erro" id="erroNome"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="E-mail">
+                        <span class="erro" id="erroEmail"></span>
+                    </div>
+                    <button type="button" id="cadastrarBtn" disabled>Cadastrar</button>
+                </div>
+            </article>
+            <div id="Redes">
+                <a href=""><img src="Imagens/instagram.png" alt="Insta"></a>
+                <a href=""><img src="Imagens/whatsapp.png" alt="Whatsapp"></a>
+                <a href=""><img src="Imagens/tik-tok.png" alt="TikTok"></a>
+                <a href=""><img src="Imagens/spotify.png" alt="Spotify"></a>
+            </div>
+        </section>
+        <section id="Informacoes">
+            <div class="Lista">
+                <ul>
+                    <h1>Institucional</h1>
+                    <li><a href=""><p>Nossa História</p></a></li>
+                    <li><a href=""><p>Política de Privacidade</p></a></li>
+                    <li><a href=""><p>Seja Franqueada</p></a></li>
+                    <li><a href=""><p>Nossas Lojas</p></a></li>
+                </ul>
+            </div>
+            <div class="Lista">
+                <ul>
+                    <h1>Informações úteis</h1>
+                    <li><a href=""><p>Política de Entrega e Retirada em Loja</p></a></li>
+                    <li><a href=""><p>Trocas e Devoluções</p></a></li>
+                    <li><a href=""><p>Regulamento e Promoções</p></a></li>
+                    <li><a href=""><p>Reclame Aqui</p></a></li>
+                </ul>
+            </div>
+            <div class="Lista">
+                <ul>
+                    <h1>Atendimento</h1>
+                    <li><a href=""><p>Fale Conosco @....</p></a></li>
+                    <li><a href=""><p>Whatsapp: ()number</p></a></li>
+                    <li><a href=""><p>Horário de Atendimento</p></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+        <footer>
+            <section id="Cartões"><img src="Imagens/Visa.png" alt="Cartão Visa"><img src="Imagens/MasterCard.png"
+                    alt="Cartão MasterCard"><img src="Imagens/Elo.png" alt="Cartão Elo"><img src="Imagens/pix.png" alt="Pagamento via Pix"><img src="" alt=""></section>
+            <section id="Adcionais">
+                <p>© 2024 Morena Rosa Indústria e Comércio de Confecções S/A - CNPJ 15.095.271/0005-79</p>
+                <p>Avenida das Fábricas, 412 BC e 462 ABC Distrito Industrial Adelino Pagani - Cianorte - Paraná</p>
+                <p>Telefone: (44) 3351-5000 - Todos os direitos reservados.</p>
+            </section>
+        </footer>
+    <script src="JS/main.js" defer></script>
+    <script src="JS/slideshow.js" defer></script>
+    <script src="JS/imagens.js" defer></script>
+</body>
+
+</html>
